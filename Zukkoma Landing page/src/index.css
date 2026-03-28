@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 100%;
+    width: 87%;
+    margin: 0 auto;
+}
+
